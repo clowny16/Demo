@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Professional Portfolio</title>
+  <link rel="stylesheet" href=" style.css" />
+  
+ 
+</head>
+<body>
+ <aside class="sidebar">
+  <div class="profile">
+    <img src="Images/my-avatar.png" alt="Profile" />
+  </div>
+  <h2>Parth Mali</h2>
+  <p><strong>Birth:</strong> 2000</p>
+  <p><strong>Place:</strong> Surat, India</p>
+  <p><strong>Email:</strong> maliparth23@gmail.com</p>
+  <p><strong>Phone:</strong> +91 8780097727</p>
+</aside>
+
+
+  <div class="main">
+    <nav class="navbar">
+      <button class="navbar-link active" data-nav-link="about">About</button>
+      <button class="navbar-link" data-nav-link="resume">Resume</button>
+      <button class="navbar-link" data-nav-link="portfolio">Portfolio</button>
+      <button class="navbar-link" data-nav-link="blog">Blog</button>
+      <button class="navbar-link" data-nav-link="contact">Contact</button>
+    </nav>
+    /* About Section */
+    <article class="about active" data-page="about">
+  <div class="about-container">
+    <h1 class="about-title-2">About Me</h1>
+    <div class="about-right">
+      <h2 class="about-title">Hi, I'm <span>Parth Mali</span></h2>
+      <h3 class="about-role">Frontend Developer</h3>
+      <p class="about-desc">
+        I create modern, responsive, and animated web applications that bring ideas to life.  
+        My focus is on clean design, smooth user experience, and performance optimization.
+      </p>
+
+      <div class="about-skills">
+        <div class="skill">
+          <span>HTML</span>
+          <div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div>
+        </div>
+        <div class="skill">
+          <span>CSS</span>
+          <div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div>
+        </div>
+        <div class="skill">
+          <span>JavaScript</span>
+          <div class="skill-bar"><div class="skill-fill" style="width:75%"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!--
+          - service
+        -->
+
+        <section class="service">
+
+          <h3 class="h3 service-title">What i'm doing</h3>
+
+          <ul class="service-list">
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./images/icon-design.svg
+                " alt="design icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Web design</h4>
+
+                <p class="service-item-text">
+                  The most modern and high-quality design made at a professional level.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./images/icon-dev.svg" alt="Web development icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Web development</h4>
+
+                <p class="service-item-text">
+                  High-quality development of sites at the professional level.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./images/icon-app.svg" alt="mobile app icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Mobile apps</h4>
+
+                <p class="service-item-text">
+                  Professional development of applications for iOS and Android.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./Images/icon-quote.svg" alt="camera icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Photography</h4>
+
+                <p class="service-item-text">
+                  I make high-quality photos of any category at a professional level.
+                </p>
+              </div>
+
+            </li>
+
+          </ul>
+
+        </section>
+
+</article>
+
+    <article class="resume" data-page="resume">
+      <h2>Resume</h2>
+      <p>Education and Experience details go here...</p>
+      <div class="skill-bar"><div class="skill-fill" style="width: 80%"></div></div>
+      <div class="skill-bar"><div class="skill-fill" style="width: 65%"></div></div>
+    </article>
+
+    <article class="portfolio" data-page="portfolio">
+      <h2>Portfolio</h2>
+      <div class="grid">
+        <div class="card">Project 1</div>
+        <div class="card">Project 2</div>
+        <div class="card">Project 3</div>
+      </div>
+    </article>
+
+    <article class="blog" data-page="blog">
+      <h2>Blog</h2>
+      <p>Coming soon...</p>
+    </article>
+
+    <article class="contact" data-page="contact">
+      <h2>Contact</h2>
+      <div class="contact-info">
+        <p><strong>Email:</strong> parth@example.com</p>
+        <p><strong>Phone:</strong> +91 98765 43210</p>
+        <p><strong>Location:</strong> Surat, India</p>
+      </div>
+
+      <div class="map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d29513.284!2d72.7936!3d21.1702!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be05d089c0f2f17%3A0x65a6c1c8a503d17d!2sSurat%2C%20Gujarat!5e0!3m2!1sen!2sin!4v1660000000000" allowfullscreen loading="lazy"></iframe>
+      </div>
+
+      <h3 style="margin-top:1.5rem;">Send a Message</h3>
+      <form class="form">
+        <input type="text" class="form-input" placeholder="Full name" required>
+        <input type="email" class="form-input" placeholder="Email address" required>
+        <textarea class="form-input" placeholder="Your Message" required></textarea>
+        <button class="form-btn" type="submit">Send Message</button>
+      </form>
+    </article>
+  </div>
+   
+  <script>
+      /* about */
+  const aboutSection = document.querySelector(".about-container");
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        aboutSection.style.opacity = "1";
+        aboutSection.style.animation = "fadeSlideUp 1s ease forwards";
+      }
+    });
+  }, { threshold: 0.3 });
+  observer.observe(aboutSection);
+
+
+    const navigationLinks = document.querySelectorAll("[data-nav-link]");
+    const pages = document.querySelectorAll("[data-page]");
+
+    navigationLinks.forEach(link => {
+      link.addEventListener("click", function () {
+        const targetPage = this.dataset.navLink;
+
+        pages.forEach(page => {
+          page.classList.remove("active");
+          if (page.dataset.page === targetPage) {
+            page.classList.add("active");
+          }
+        });
+
+        navigationLinks.forEach(nav => nav.classList.remove("active"));
+        this.classList.add("active");
+      });
+    });
+  </script>
+</body>
+</html>
